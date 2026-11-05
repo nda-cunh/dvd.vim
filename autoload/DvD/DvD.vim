@@ -190,18 +190,18 @@ endclass
 
 export def CreatePatate(nb: number)
 	try 
-		g:SupraNotification(['Supra-Potatoe', 'use **:Stop** to clear the screen'], {icon: '🥔'})
+		g:SupraNotification(['Supra-Potatoe', 'use **:DvDStop** to clear the screen'], {icon: '🥔'})
 	catch
-		echom 'Supra-Potatoe: use **:Stop** to clear the screen'
+		echom 'Supra-Potatoe: use **:DvDStop** to clear the screen'
 	endtry
 	timer_start(10, (_) => Patate.new(), {repeat: nb})
 enddef
 
 export def CreateDvD(nb: number)
 	try 
-		g:SupraNotification(['Supra-Potatoe', 'use **:Stop** to clear the screen'], {icon: '🥔'})
+		g:SupraNotification(['Supra-Potatoe', 'use **:DvDStop** to clear the screen'], {icon: '🥔'})
 	catch
-		echom 'Supra-Potatoe: use **:Stop** to clear the screen'
+		echom 'Supra-Potatoe: use **:DvDStop** to clear the screen'
 	endtry
 	timer_start(10, (_) => DvD.new(), {repeat: nb})
 enddef
